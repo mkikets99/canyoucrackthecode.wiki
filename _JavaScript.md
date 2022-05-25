@@ -241,14 +241,22 @@ console.log(all_posible.length,all_posible)
 
 The process is quite simple:
 
-1. We need to eliminate all codes that doesn't have at least 1 `orpr` rule confirmation (`At least one number must be at right position`)
-2. We are checking if count of numbers in code from rule `trwp` are equal to rule count (`If lenght is three, then there is 2 right numbers`)
-3. We are checking if count of numbers in code from rule `orwp1` are equal to rule count (`If lenght is three, then there is 1 right numbers`)
-4. We are checking if count of numbers in code from rule `orwp2` are equal to rule count (`If lenght is three, then there is 1 right numbers`)
-5. We are checking if count of numbers in code from rule `orpr` are equal to rule count (`If lenght is three, then there is 1 right numbers with right position`)
-6. We are eliminating all codes where at least one granted number is in `trwp` position (`If granted number is in position where it cannot be that this is wrong combination`)
-7. We are eliminating all codes where at least one granted number is in `orwp1` position (`If granted number is in position where it cannot be that this is wrong combination`)
-8. We are eliminating all codes where at least one granted number is in `orwp2` position (`If granted number is in position where it cannot be that this is wrong combination`)
+1. We need to eliminate all codes that doesn't have at least 1 `orpr` rule confirmation  
+(`At least one number must be at right position`)
+2. We are checking if count of numbers in code from rule `trwp` are equal to rule count  
+(`If lenght is three, then there is 2 right numbers`)
+3. We are checking if count of numbers in code from rule `orwp1` are equal to rule count  
+(`If lenght is three, then there is 1 right numbers`)
+4. We are checking if count of numbers in code from rule `orwp2` are equal to rule count  
+(`If lenght is three, then there is 1 right numbers`)
+5. We are checking if count of numbers in code from rule `orpr` are equal to rule count  
+(`If lenght is three, then there is 1 right numbers with right position`)
+6. We are eliminating all codes where at least one granted number is in `trwp` position  
+(`If granted number is in position where it cannot be that this is wrong combination`)
+7. We are eliminating all codes where at least one granted number is in `orwp1` position  
+(`If granted number is in position where it cannot be that this is wrong combination`)
+8. We are eliminating all codes where at least one granted number is in `orwp2` position  
+(`If granted number is in position where it cannot be that this is wrong combination`)
 
 After each operation there is a call for `checkAndExit` function to end work earlier if result is founded.
 
