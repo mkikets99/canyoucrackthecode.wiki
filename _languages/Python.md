@@ -11,8 +11,9 @@ from re import search
 
 This segment importing modules:
 
-* `lodash`        - Library for working with arrays
-* `readline-sync` - Simple library to read input from user
+* `itertools.product`   - Function used to generate all posible combinations
+* `collections.Counter` - Simple class to count characters
+* `re.search`           - Function for RegExp search
 
 ```python
 def replacer(str_to_change,ind,symb):
@@ -233,6 +234,6 @@ The process is quite simple:
 8. We are eliminating all codes where at least one granted number is in `orwp2` position  
 (`If granted number is in position where it cannot be that this is wrong combination`)
 
-After each operation there is a call for `checkAndExit` function to end work earlier if result is founded.
+After each operation there is a call for `check_and_exit` function to end work earlier if result is founded.
 
 If after all work there is no exit, applications print out amount of combinations left and those combinations.
