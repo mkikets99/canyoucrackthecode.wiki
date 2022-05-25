@@ -1,4 +1,4 @@
-# Understanding C/C++ the code
+# Understanding C++ the code
 Here is a explanation for every section in cpp code
 ## Pre-Initialization
 
